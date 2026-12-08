@@ -9,5 +9,7 @@ for i in range(N):
     y = random()
     if x * x + y * y < 1:
         C = C + 1
-resultat = C / N
-print(resultat)
+        
+        
+resultat_pi = 4 * (C / N)
+print(resultat_pi)
